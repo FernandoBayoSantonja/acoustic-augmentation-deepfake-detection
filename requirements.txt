@@ -1,0 +1,11 @@
+# Measured original Python 3.12.4 environment; CPU PyTorch.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.5
+soundfile==0.14.0
+pandas==3.1.2
+matplotlib==3.11.2
+scipy==1.18.1
+librosa==1.0.1
+torch==2.15.0+cpu
+IPython==9.19.1
+Pillow==13.0.0

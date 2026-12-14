@@ -1,0 +1,7 @@
+{
+  "excludes_feature_extraction": true,
+  "includes_feature_cache_read": true,
+  "inference_seconds": 8.436007800075458,
+  "origin": "measured",
+  "smoke_validation_proxy": false
+}

@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "confusion_matrices.json": "a9ee0a89a03d1f6cb45656e61f651db5d37a7badcf975d82489bc040a1d15b06",
+    "final.pt": "dbe788aa47b6ca2c0365ced4786a0e3ed066c10b502edbab79df86d79a44076a",
+    "metrics.csv": "eab069c9ade8562c7f6ce9ad686252ba7061a637dea9684c765f38f9e8e83a1e",
+    "predictions.csv": "44f5aca4e79933c1eb8571779295ce1b0baa2a1a1bbf5f54a1a63ed39d14242f",
+    "runtimes.csv": "b02e036e371d6d0ab8c34f17da79e9a42f63b9339cd4eae995aea05284dddabc",
+    "training_history.csv": "4c2a630b180047317d0d3d3887f8354f5bf33d1495d9caf0e8f9623e852bd12e",
+    "training_runtime.json": "9c432d4713434794c21cab30c76f5b8a73b62baf421033a433673e0fa10313ca"
+  }
+}

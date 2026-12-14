@@ -1,0 +1,12 @@
+Parameter,Speaker range,Speaker draw,Microphone range,Microphone draw
+
+High-pass (Hz),80 to 300,250.2703,30 to 150,147.0747
+
+Low-pass (Hz),4000 to 7500,5536.0745,5000 to 7500,6902.8493
+
+Peaking center (Hz),300 to 3000,2618.2144,500 to 4000,3251.2251
+
+Peaking gain (dB),-6 to 6,2.3684,-4 to 4,-2.9751
+
+Q,0.5 to 2,0.6413,0.5 to 2,1.1756
+

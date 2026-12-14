@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "progress.json": "afae4f6d618fb30b4356166c20c1c41b6155192532a74a0949bc9c3a0aa7420d",
+    "recording_timings.csv": "706aefb86547ef5dbccf26042767a9f0796b89806248f32e2a935b4c9f86dfb0",
+    "runtime.json": "960707148d5fe4b9911c4c721ec66eac4b43ba6b8bafaf157d3b540c6fd78f9d",
+    "training.npy": "555000ad1eafc866fe543f7e95f91d4ffed381c35b6c599980090c9199129a5d"
+  }
+}

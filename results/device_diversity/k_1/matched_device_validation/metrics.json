@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.936,
+  "balanced_accuracy": 0.9359999999999999,
+  "condition": "k_1",
+  "domain": "matched_device_validation",
+  "eer": 0.040000000000000036,
+  "f1": 0.9393939393939394,
+  "fn": 4,
+  "fp": 60,
+  "log_loss": 0.1721047678768924,
+  "n": 1000,
+  "precision": 0.8920863309352518,
+  "recall": 0.992,
+  "roc_auc": 0.9933040000000001,
+  "specificity": 0.88,
+  "tn": 440,
+  "tp": 496
+}

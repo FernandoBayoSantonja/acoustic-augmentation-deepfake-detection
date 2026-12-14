@@ -1,0 +1,4 @@
+Seed,RIR,Category,Background,Start (samples),Injected target SNR (dB),Opus target (bps)
+
+42,VUT_FIT_E112/MicID01/SpkID03_20170824_S/30/RIR/IR_sweep_15s_45Hzto22kHz_FS16kHz.v00.wav,music,music/jamendo/music-jamendo-0206.wav,1676739,7.562273,15095
+

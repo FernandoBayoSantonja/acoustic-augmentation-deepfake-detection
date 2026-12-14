@@ -1,0 +1,7 @@
+metric,value,cases,origin,source
+maximum_absolute_snr_error_db,5.265308473667574e-07,4000,retrieved,noise.csv
+invalid_full_chain_outputs,0,4000,retrieved_from_exhaustive_report,full_chain.csv
+maximum_absolute_convolution_error,8.960610862196461e-07,100,newly_computed,room.csv
+maximum_absolute_device_frequency_response_error_db,0.6438325601464925,4000,newly_computed,devices.csv
+maximum_absolute_codec_sample_count_difference,0,4000,newly_computed,codecs.csv
+maximum_absolute_codec_residual_delay_samples,1583,4000,newly_computed,codecs.csv

@@ -1,0 +1,12 @@
+,,recordings,recordings_with_encoding_limit,fraction_with_encoding_limit
+
+split,class,,,
+
+training,fake,6978,4216,0.604185
+
+real,6978,2953,0.423187
+
+validation,fake,1413,871,0.616419
+
+real,1413,593,0.419674
+

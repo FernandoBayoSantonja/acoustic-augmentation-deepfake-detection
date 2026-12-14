@@ -1,0 +1,25 @@
+{
+  "artifact_storage_bytes_excluding_report": 1558097334,
+  "estimated_feature_bytes": 1543681152,
+  "generation_seconds": 2968.8304941999995,
+  "status": "complete_and_verified",
+  "timing_boundaries": "Generation includes inventories, loading, fitting, all augmentations/features and serialization; validation is a separate exhaustive replay; total includes both. Report writing is excluded.",
+  "total_seconds": 5934.2179175,
+  "validation": {
+    "conditions": [
+      "baseline",
+      "room",
+      "noise",
+      "devices",
+      "opus",
+      "full_chain"
+    ],
+    "maximum_injected_snr_error_db": 6.867031601132112e-07,
+    "reproducibility": "bit-identical exhaustive replay",
+    "standardized_matrices_checked": 25000,
+    "status": "passed",
+    "training_recordings": 4000,
+    "validation_recordings": 1000
+  },
+  "validation_seconds": 2965.3871074
+}

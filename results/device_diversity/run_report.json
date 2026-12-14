@@ -1,0 +1,8 @@
+{
+  "current_invocation_seconds": 1200.9346329999971,
+  "full_experiment_launched": true,
+  "note": "Stage runtimes retain actual completed work across restarts; invocation time includes preflight/analysis.",
+  "protected_artifacts_unchanged": 94,
+  "smoke": false,
+  "status": "complete"
+}

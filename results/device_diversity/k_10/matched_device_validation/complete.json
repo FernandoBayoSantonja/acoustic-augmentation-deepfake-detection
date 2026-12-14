@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "confusion.json": "bf8c5e81aee8744da65d8922d8c9d6e39f8d2ba5491715ef534d85f4b11502fd",
+    "metrics.json": "5270bf71dca2874ffc0860612aab3111d898d755cf18fd9f244b93cc8660837a",
+    "precision_recall.csv": "261510d60652950d3f854b28bf2cc3a3aaa295fd2ac53c0d9690cd4a51a81e10",
+    "predictions.csv": "5b584fa384dac812d33d74ba280e941bb6c0fd175bb82512f6067ad9b08fa3fa",
+    "roc.csv": "c28d4a66b311454dfd0ad9e860add215fc9acc2449dd3d4d9d811f581e17745a",
+    "runtime.json": "772d4f26eace782b34fc837e5f5950e04539cdbd0e19753a7806e7c8ab119d10"
+  }
+}

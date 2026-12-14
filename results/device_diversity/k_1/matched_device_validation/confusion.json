@@ -1,0 +1,19 @@
+{
+  "columns": "predicted",
+  "counts": [
+    [
+      440,
+      60
+    ],
+    [
+      4,
+      496
+    ]
+  ],
+  "labels": [
+    "real",
+    "fake"
+  ],
+  "rows": "true",
+  "threshold": 0.5
+}

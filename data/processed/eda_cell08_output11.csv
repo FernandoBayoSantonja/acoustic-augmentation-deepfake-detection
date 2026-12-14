@@ -1,0 +1,10 @@
+,observation,split,class,value,filename
+
+0,Highest RMS,training,real,0.999996,file23217.wav_16k.wav_norm.wav_mono.wav_silence.wav_2sec.wav
+
+1,Lowest peak amplitude,training,real,0.073700,file19102.wav_16k.wav_norm.wav_mono.wav_silence.wav_2sec.wav
+
+2,Highest exact-zero fraction,training,fake,0.333188,file24593.mp3.wav_16k.wav_norm.wav_mono.wav_silence.wav_2sec.wav
+
+3,Highest encoding-limit fraction,training,real,0.877687,file23217.wav_16k.wav_norm.wav_mono.wav_silence.wav_2sec.wav
+

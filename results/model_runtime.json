@@ -1,0 +1,586 @@
+{
+  "validation": "passed",
+  "parameter_count": 208321,
+  "serialized_state_dict_bytes": 836621,
+  "input_shapes_batch_frames": [
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      101
+    ],
+    [
+      2,
+      200
+    ],
+    [
+      2,
+      201
+    ],
+    [
+      1,
+      301
+    ],
+    [
+      1,
+      501
+    ],
+    [
+      64,
+      201
+    ]
+  ],
+  "torch": "2.15.0+cpu",
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 2, GenuineIntel",
+  "intraop_threads": 1,
+  "interop_threads": 4,
+  "warmups_per_batch": 3,
+  "measured_iterations_per_batch": 10,
+  "seed": 42,
+  "timing": "perf_counter; preallocated CPU float32 inputs; inference forward under inference_mode; backward-only excludes forward; combined includes autograd forward and upstream gradient creation; excludes zero_grad, optimizer, I/O and feature extraction",
+  "limitations": "One CPU intraop thread to limit contention with independent dataset generation; no affinity isolation, throughput guarantee or optimizer updates.",
+  "benchmarks": [
+    {
+      "batch": 1,
+      "frames": 201,
+      "inference_forward": {
+        "mean_ms": 42.96697000004315,
+        "median_ms": 42.0840499998576,
+        "min_ms": 35.81460000032166,
+        "max_ms": 60.70380000028308,
+        "samples_ms": [
+          35.81460000032166,
+          60.70380000028308,
+          44.7732000002361,
+          43.09979999970892,
+          43.710099999771046,
+          39.82700000005934,
+          37.76000000016211,
+          44.52240000000529,
+          38.39049999987765,
+          41.068300000006275
+        ]
+      },
+      "backward_only": {
+        "mean_ms": 36.75852999995186,
+        "median_ms": 35.98684999997204,
+        "min_ms": 28.863099999853148,
+        "max_ms": 47.115800000028685,
+        "samples_ms": [
+          39.49610000017856,
+          36.486100000274746,
+          28.863099999853148,
+          38.944399999763846,
+          39.025199999741744,
+          34.18340000007447,
+          35.48759999966933,
+          47.115800000028685,
+          32.797800000025745,
+          35.18579999990834
+        ]
+      },
+      "autograd_forward_backward": {
+        "mean_ms": 81.08668999989277,
+        "median_ms": 81.6330499999367,
+        "min_ms": 76.12849999986793,
+        "max_ms": 87.89600000000064,
+        "samples_ms": [
+          81.96889999999257,
+          81.29719999988083,
+          76.95259999991322,
+          87.89600000000064,
+          86.75819999962187,
+          82.56219999975656,
+          76.31599999967875,
+          84.27400000027774,
+          76.71329999993759,
+          76.12849999986793
+        ]
+      }
+    },
+    {
+      "batch": 64,
+      "frames": 201,
+      "inference_forward": {
+        "mean_ms": 2645.9492400000727,
+        "median_ms": 2740.928500000109,
+        "min_ms": 1570.8432999999786,
+        "max_ms": 4188.676300000225,
+        "samples_ms": [
+          3165.7051000001957,
+          2767.4574000002394,
+          4188.676300000225,
+          2714.399599999979,
+          2254.696299999978,
+          2839.813399999912,
+          2279.445200000282,
+          2777.095200000076,
+          1901.3605999998617,
+          1570.8432999999786
+        ]
+      },
+      "backward_only": {
+        "mean_ms": 2228.0362400000286,
+        "median_ms": 2120.698550000043,
+        "min_ms": 1395.1491000002534,
+        "max_ms": 3444.5583000001534,
+        "samples_ms": [
+          2459.682000000157,
+          3444.5583000001534,
+          2116.4506000000074,
+          2126.371299999846,
+          3381.338499999856,
+          2106.6055000001143,
+          2124.9465000000782,
+          1684.5241999999416,
+          1440.736399999878,
+          1395.1491000002534
+        ]
+      },
+      "autograd_forward_backward": {
+        "mean_ms": 4786.503499999935,
+        "median_ms": 4779.533299999912,
+        "min_ms": 3008.4389000003284,
+        "max_ms": 6971.935999999914,
+        "samples_ms": [
+          5410.977200000161,
+          6971.935999999914,
+          5502.550700000029,
+          4783.299199999874,
+          5542.755099999795,
+          4772.908699999789,
+          4775.76739999995,
+          3880.471999999827,
+          3215.929799999685,
+          3008.4389000003284
+        ]
+      }
+    }
+  ],
+  "optimization_comparison": {
+    "timestamp_utc": "2026-12-12T11:33:44.648738+00:00",
+    "torch": "2.15.0+cpu",
+    "default_intraop_threads": 4,
+    "thread_counts": [
+      1,
+      2,
+      4
+    ],
+    "seed": 42,
+    "source_sha256": "d4c7cfdbd6950647b200ad2221804c28fa86440d351223cf48d01ea7829ff2e4",
+    "warmups": 3,
+    "measured_repetitions": 10,
+    "input": "CPU float32 (B,1,64,201), synthetic normal inputs and alternating binary targets",
+    "optimizer": "Adam lr=0.001; remaining PyTorch defaults, disposable model; no real training",
+    "timing": "perf_counter; complete zero_grad/forward/BCEWithLogitsLoss/backward/Adam step; validation forward+BCE under no_grad; excludes input allocation, initialization, assertions, loading, feature extraction, checkpointing and metrics",
+    "ram": "Windows GetProcessMemoryInfo PeakWorkingSetSize, fresh subprocess for each configuration; includes interpreter/PyTorch/model/optimizer/inputs/activations and warmups, excludes parent and other processes",
+    "estimate": "6*15 epochs*(floor(4000/B)*full training step + measured remainder step if any + floor(1000/B)*full validation step + measured remainder validation); same validation batch size; no dropped records",
+    "generation_guard": "Waited for previously identified Stage 10 process IDs 6380 and 22536 to exit; never paused or modified them",
+    "limitations": "Synthetic warmed repeated inputs; fixed configuration order; one host, no affinity isolation; extrapolated compute only, not guaranteed end-to-end duration; no thread or batch choice applied to model/training code",
+    "results": [
+      {
+        "batch": 32,
+        "intraop_threads": 1,
+        "interop_threads": 4,
+        "mean_step_ms": 2440.2809599999273,
+        "recordings_per_second": 13.113244140543946,
+        "peak_process_ram_bytes": 642199552,
+        "estimated_six_models_seconds": 30214.750562099623,
+        "training": {
+          "32": {
+            "mean_seconds": 2.440280959999927,
+            "samples_seconds": [
+              2.913738999999623,
+              2.3792763999999806,
+              2.492889699999978,
+              2.435905399999683,
+              2.3702348999995593,
+              2.3281230000002324,
+              2.3581778000007034,
+              2.6071916999999303,
+              2.3821856999993543,
+              2.1350860000002285
+            ]
+          }
+        },
+        "validation": {
+          "32": {
+            "mean_seconds": 0.9785510000001523,
+            "samples_seconds": [
+              1.0320141000001968,
+              0.9680990999995629,
+              1.0004162000004726,
+              1.2324263000000428,
+              1.0143944000001284,
+              1.0675472000002628,
+              0.9715832000001683,
+              0.9947490000004109,
+              0.6934636000005412,
+              0.810816899999736
+            ]
+          },
+          "8": {
+            "mean_seconds": 0.3492496900002152,
+            "samples_seconds": [
+              0.21921999999995023,
+              0.18989570000030653,
+              0.20826949999991484,
+              0.28049210000062885,
+              0.2907144000000699,
+              0.28488500000003114,
+              0.4481716000000233,
+              0.5738389000007373,
+              0.4998616000002585,
+              0.49714810000023135
+            ]
+          }
+        }
+      },
+      {
+        "batch": 32,
+        "intraop_threads": 2,
+        "interop_threads": 4,
+        "mean_step_ms": 1274.952630000007,
+        "recordings_per_second": 25.0989717163059,
+        "peak_process_ram_bytes": 642981888,
+        "estimated_six_models_seconds": 16164.10987379995,
+        "training": {
+          "32": {
+            "mean_seconds": 1.2749526300000071,
+            "samples_seconds": [
+              1.3773854000000938,
+              1.2973289999999906,
+              1.4153476999999839,
+              1.295313300000089,
+              1.272809000000052,
+              1.2508797000000413,
+              1.2760193999993135,
+              1.1888865000000806,
+              1.2272712000003594,
+              1.1482851000000664
+            ]
+          }
+        },
+        "validation": {
+          "32": {
+            "mean_seconds": 0.6476588599999559,
+            "samples_seconds": [
+              0.5590007000000696,
+              0.7672674000004918,
+              0.6257955999999467,
+              0.6971088999998756,
+              0.6777191000001039,
+              0.5964181999997891,
+              0.5466822999997021,
+              0.7149214000000939,
+              0.622233299999607,
+              0.6694416999998793
+            ]
+          },
+          "8": {
+            "mean_seconds": 0.15471740999992106,
+            "samples_seconds": [
+              0.19122749999951338,
+              0.1807771000003413,
+              0.20432499999969878,
+              0.18563849999918602,
+              0.1830549999995128,
+              0.14693119999992632,
+              0.11594100000002072,
+              0.12471890000051644,
+              0.10350339999968128,
+              0.11105650000081368
+            ]
+          }
+        }
+      },
+      {
+        "batch": 32,
+        "intraop_threads": 4,
+        "interop_threads": 4,
+        "mean_step_ms": 948.3201299999564,
+        "recordings_per_second": 33.74387929527708,
+        "peak_process_ram_bytes": 686628864,
+        "estimated_six_models_seconds": 12558.49454429931,
+        "training": {
+          "32": {
+            "mean_seconds": 0.9483201299999564,
+            "samples_seconds": [
+              0.47851020000052813,
+              0.5142099000004237,
+              0.7024205999996411,
+              0.9506695999998556,
+              1.9632461999999578,
+              0.9111186000000089,
+              1.235074600000189,
+              1.0702694999999949,
+              0.9072772999998051,
+              0.7504047999991599
+            ]
+          }
+        },
+        "validation": {
+          "32": {
+            "mean_seconds": 0.6711533299999246,
+            "samples_seconds": [
+              0.3831921000000875,
+              0.4374669000007998,
+              0.41080389999933686,
+              0.6330142999995587,
+              0.8923088000001371,
+              0.7886423999998442,
+              0.6434238000001642,
+              1.1794045999995433,
+              0.6499631999995472,
+              0.6933133000002272
+            ]
+          },
+          "8": {
+            "mean_seconds": 0.19305879000012283,
+            "samples_seconds": [
+              0.2025127999995675,
+              0.28011530000003404,
+              0.16150529999958962,
+              0.18040230000042357,
+              0.17255540000041947,
+              0.17164469999988796,
+              0.16666780000014114,
+              0.1689131000002817,
+              0.2380066000005172,
+              0.18826460000036604
+            ]
+          }
+        }
+      },
+      {
+        "batch": 64,
+        "intraop_threads": 1,
+        "interop_threads": 4,
+        "mean_step_ms": 3091.249659999994,
+        "recordings_per_second": 20.703601144916945,
+        "peak_process_ram_bytes": 983433216,
+        "estimated_six_models_seconds": 20599.619090399843,
+        "training": {
+          "64": {
+            "mean_seconds": 3.091249659999994,
+            "samples_seconds": [
+              3.322015300000203,
+              3.3595338999994055,
+              3.868624499999896,
+              3.4580512000002273,
+              2.461623099999997,
+              2.207043800000065,
+              1.794616799999858,
+              2.8147193000004336,
+              3.5793651000003592,
+              4.046903599999496
+            ]
+          },
+          "32": {
+            "mean_seconds": 2.1755819500000144,
+            "samples_seconds": [
+              1.3217797999996037,
+              1.7218392000004314,
+              2.056239900000037,
+              1.965840599999865,
+              2.0299482000000353,
+              2.137878399999863,
+              2.7455669000000853,
+              3.334400800000367,
+              2.6348843000005218,
+              1.807441399999334
+            ]
+          }
+        },
+        "validation": {
+          "64": {
+            "mean_seconds": 2.2494308799999088,
+            "samples_seconds": [
+              1.204026899999917,
+              2.5030679999999847,
+              2.6707440000000133,
+              2.2226104999999734,
+              2.0685099000002083,
+              2.1735892999995485,
+              2.0958139999993364,
+              2.4692285999999513,
+              2.731232699999964,
+              2.3554849000001923
+            ]
+          },
+          "40": {
+            "mean_seconds": 1.3101324899999782,
+            "samples_seconds": [
+              1.4706519999999728,
+              1.4992247000000134,
+              1.6007370999996056,
+              1.4669000999992932,
+              1.163947900000494,
+              1.2214024999993853,
+              1.2899176999999327,
+              0.9907209000002695,
+              1.2958382000006168,
+              1.1019838000001982
+            ]
+          }
+        }
+      },
+      {
+        "batch": 64,
+        "intraop_threads": 2,
+        "interop_threads": 4,
+        "mean_step_ms": 2807.765830000062,
+        "recordings_per_second": 22.793923665635102,
+        "peak_process_ram_bytes": 984379392,
+        "estimated_six_models_seconds": 17524.680955200685,
+        "training": {
+          "64": {
+            "mean_seconds": 2.8077658300000623,
+            "samples_seconds": [
+              2.8726089000001593,
+              2.9242087000002357,
+              2.807829899999888,
+              2.5534751999994114,
+              2.6552923000008377,
+              2.6538461000000098,
+              2.7695966999999655,
+              2.8167020000000775,
+              3.12593089999973,
+              2.8981676000003063
+            ]
+          },
+          "32": {
+            "mean_seconds": 1.2036961799999517,
+            "samples_seconds": [
+              1.336127700000361,
+              1.1906563999991704,
+              1.2962278000004517,
+              1.2762823000002754,
+              1.1867718999992576,
+              1.1996926000001622,
+              1.2359860999995362,
+              1.08783990000029,
+              1.1027819000000818,
+              1.1245951999999306
+            ]
+          }
+        },
+        "validation": {
+          "64": {
+            "mean_seconds": 1.2397478000002593,
+            "samples_seconds": [
+              1.1537258000007569,
+              1.2543970000006084,
+              1.1442087000004904,
+              1.3872457000006762,
+              1.2104325000000244,
+              1.3806163999997807,
+              1.3007944999999381,
+              1.2979053999997632,
+              1.0961028000001534,
+              1.1720492000004015
+            ]
+          },
+          "40": {
+            "mean_seconds": 0.8372826399999213,
+            "samples_seconds": [
+              0.8647041999993235,
+              0.7571484000000055,
+              0.7868280000002414,
+              0.8875865999998496,
+              0.9190855000006195,
+              0.8221045999998751,
+              0.9130336999996871,
+              0.8092564999997194,
+              0.7666469999994661,
+              0.8464319000004252
+            ]
+          }
+        }
+      },
+      {
+        "batch": 64,
+        "intraop_threads": 4,
+        "interop_threads": 4,
+        "mean_step_ms": 1539.9836500001584,
+        "recordings_per_second": 41.55888278423827,
+        "peak_process_ram_bytes": 999317504,
+        "estimated_six_models_seconds": 10196.541247500563,
+        "training": {
+          "64": {
+            "mean_seconds": 1.5399836500001585,
+            "samples_seconds": [
+              1.0405717000003278,
+              1.023963399999957,
+              0.9857212999995681,
+              1.1102656000002753,
+              1.0766811000003145,
+              1.4091766000001371,
+              2.0706235000006927,
+              2.1931552000005468,
+              2.463388799999848,
+              2.0262892999999167
+            ]
+          },
+          "32": {
+            "mean_seconds": 1.1480494000000363,
+            "samples_seconds": [
+              1.2271374000001742,
+              1.1601768999998967,
+              1.171204399999624,
+              1.0449485999997705,
+              1.17515640000056,
+              1.0067822000000888,
+              1.0048440000000483,
+              1.1633643999994092,
+              1.2003442000004725,
+              1.3265355000003183
+            ]
+          }
+        },
+        "validation": {
+          "64": {
+            "mean_seconds": 1.0696324099997583,
+            "samples_seconds": [
+              1.1723891999999978,
+              1.218117199999142,
+              1.0389832999999271,
+              1.1556534000001193,
+              1.0428259999998772,
+              1.0556259999993927,
+              1.145562699999573,
+              0.9497874999997293,
+              0.9549929999993765,
+              0.9623858000004475
+            ]
+          },
+          "40": {
+            "mean_seconds": 0.6233809000000292,
+            "samples_seconds": [
+              0.6131999999997788,
+              0.5815652999999656,
+              0.5378264000000854,
+              0.5394686999998157,
+              0.6083852000001571,
+              0.6403558000001794,
+              0.6242444999998042,
+              0.7273747999997795,
+              0.7206518000002688,
+              0.6407365000004575
+            ]
+          }
+        }
+      }
+    ],
+    "recommended_computational_configuration": {
+      "batch": 64,
+      "intraop_threads": 4,
+      "basis": "Lowest measured extrapolated training-plus-validation time among tested configurations; recommendation only, not a finalized training setting"
+    },
+    "report_validation": "Passed unique configuration, positive finite timing/RAM, sample mean, throughput and exact full/remainder batch extrapolation checks"
+  }
+}

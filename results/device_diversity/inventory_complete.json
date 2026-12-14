@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "assignments.csv": "2b37af4c874c7d4f8c2b6bdbebcaf1525b4dfd7727decf3a60bfb9cf8e4a2c60",
+    "inventories.json": "e3413cff96739c987ca06113ea08639296363013206f6e625ccd678331adc055",
+    "inventory.json": "38cfaf07bdf46a9174f79c3b84d58e3912fe75f6f050804bb0414d02eadd9cc2",
+    "normalization.json": "b07ae707cff15b3a6ef78dc2bfe1618ac831c160a685a6bfa01522cf30f05c2a"
+  }
+}

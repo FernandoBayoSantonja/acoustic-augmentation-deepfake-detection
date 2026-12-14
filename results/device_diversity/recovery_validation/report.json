@@ -1,0 +1,43 @@
+{
+  "atomic_writers_verified": [
+    "JSON",
+    "CSV",
+    "NumPy",
+    "PyTorch"
+  ],
+  "committed_k100_test_predictions": 316,
+  "completed_models_reused": [
+    1,
+    10,
+    100
+  ],
+  "existing_experiment_files_checked": 1088,
+  "features_generated": false,
+  "inference_performed": false,
+  "maximum_backoff_seconds": 7.1000000000000005,
+  "next_test_row_zero_based": 316,
+  "nontransient_error_immediate": true,
+  "original_and_experiment_artifacts_unchanged": true,
+  "persistent_lock_attempts": 8,
+  "real_windows_sharing_lock_verified": true,
+  "remaining_k100_test_predictions": 500,
+  "seconds": 20.99318350001704,
+  "source_sha256": {
+    "atomic_write_retry.py": "e772f71ea60cb8c716bb7692adba453da07a9731fbd36b94c9d5701ed4c30205",
+    "run_diversity_resumable.py": "7827c681a038b18fb19d2f24da91d8915e199579b3816cf759ec5602d873350d"
+  },
+  "status": "passed",
+  "temporary_file_policy": "Existing interrupted .tmp retained; committed JSON is authoritative. Uncommitted inference is recomputed on restart.",
+  "total_test_recordings": 816,
+  "training_performed": false,
+  "transient_fault_tests": [
+    "Windows 5: recovery passed",
+    "Windows 32: recovery passed",
+    "Windows 33: recovery passed"
+  ],
+  "valid_feature_caches_reused": [
+    1,
+    10,
+    100
+  ]
+}

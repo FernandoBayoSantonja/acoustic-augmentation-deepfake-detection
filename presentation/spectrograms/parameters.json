@@ -1,0 +1,159 @@
+{
+  "selection": "First saved Stage 10 training row (index 0); no new sampling or selection by appearance.",
+  "recording": "data/raw/for-2sec/for-2seconds/training/fake/file24366.mp3.wav_16k.wav_norm.wav_mono.wav_silence.wav_2sec.wav",
+  "label": "fake",
+  "source_seed": 42,
+  "saved_row": 0,
+  "parameters": {
+    "bitrate_bps": 15617,
+    "microphone": {
+      "highpass_hz": 32.827687453290444,
+      "lowpass_hz": 6308.206613696364,
+      "peak_gain_db": 1.8818971230623625,
+      "peak_hz": 608.278526880865,
+      "q": 1.9057797686014095
+    },
+    "noise": {
+      "category": "speech",
+      "path": "data/raw/musan/speech/librivox/speech-librivox-0115.wav",
+      "sample_rate": 16000,
+      "snr_db": 14.282256623527052,
+      "start_sample": 2105246
+    },
+    "rir_path": "data/raw/BUT_ReverbDB_rel_19_06_RIR-Only/VUT_FIT_E112/MicID01/SpkID02_20170824_S/02/RIR/IR_sweep_15s_45Hzto22kHz_FS16kHz.v00.wav",
+    "speaker": {
+      "highpass_hz": 159.60851802630006,
+      "lowpass_hz": 7310.784422427351,
+      "peak_gain_db": 4.068131352218424,
+      "peak_hz": 2853.0981290481377,
+      "q": 1.614578710002768
+    }
+  },
+  "ffmpeg": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "noise_segment_samples": [
+    2105246,
+    2137246
+  ],
+  "room_processing": "Unit-L2 RIR; FFT convolution; retain first N samples; no delay compensation.",
+  "device_processing": "Existing causal speaker HP/LP/peaking EQ then microphone HP/LP/peaking EQ.",
+  "codec_processing": "Existing Opus VoIP VBR, 20 ms frames; reversible headroom gain and metadata trimming.",
+  "stft": {
+    "sample_rate": 16000,
+    "window": "periodic Hann",
+    "win_length": 400,
+    "hop_length": 160,
+    "n_fft": 512,
+    "center": true,
+    "pad_mode": "constant",
+    "shape": [
+      257,
+      201
+    ]
+  },
+  "display": {
+    "time_seconds": [
+      0,
+      2
+    ],
+    "frequency_khz": [
+      0,
+      8
+    ],
+    "cmap": "magma",
+    "db_limits": [
+      -90,
+      0
+    ],
+    "reference": "20 log10(one-sided peak amplitude / 1.0); window-sum scaling, no per-image normalization.",
+    "dpi": 300,
+    "pixels": [
+      1800,
+      450
+    ],
+    "aspect_ratio": 4,
+    "panel_fit": "Slides 6-9 inspected as rendered: each image slot below its heading is approximately 215 by 54 pixels in the 536 by 302 slide preview; 4:1 export.",
+    "titles": "Omitted: Original/Augmented headings already exist in presentation."
+  },
+  "input_sha256": {
+    "data\\raw\\for-2sec\\for-2seconds\\training\\fake\\file24366.mp3.wav_16k.wav_norm.wav_mono.wav_silence.wav_2sec.wav": "c22e994ffe549bdb8eb0840578339e23bb94417324a5a53df9e472d79db73480",
+    "data\\raw\\BUT_ReverbDB_rel_19_06_RIR-Only\\VUT_FIT_E112\\MicID01\\SpkID02_20170824_S\\02\\RIR\\IR_sweep_15s_45Hzto22kHz_FS16kHz.v00.wav": "7aac858f2380e88718ffe413970c4fe1f505e753d109446a4e6136c3b0df0aef",
+    "data\\raw\\musan\\speech\\librivox\\speech-librivox-0115.wav": "cf731886c3908a414086327a9097832426c11848518af4571fd7b8e42b6897f3"
+  },
+  "protected_sha256": {
+    "Presentation.pdf": "30bcaacf9c3c9222a61b33bd99aee7c1594704d665320fdd748744dbe1dd3a92",
+    "src\\augmentations.py": "0e6daca054964ab992a22fcfb3477d69513d270f921d50f489308a27bb0c4160",
+    "src\\data.py": "cdacaf3fa04850b8521631f44f94cce95075b42e8d8d6448ef8ab75754b3f3ec",
+    "src\\diversity_analysis.py": "81e1a8d8065b673679c584bcd5435b774910b3fe6ba9e6c37f3d8ff56e016922",
+    "src\\features.py": "91930cc8cc367c1d657346cd3adf590c14ff32ba0d07d4c9012ed4cd1b725c50",
+    "src\\model.py": "d4c7cfdbd6950647b200ad2221804c28fa86440d351223cf48d01ea7829ff2e4",
+    "src\\train.py": "c002e23617ea0b305996aa55d4dcf9f92a24edad361de1a977c6ebde95b90d84",
+    "data\\processed\\stage10_seed42\\augmentation_parameters.json": "8889bcc7356b30995a93f90b0d34d3d56d3352266caa6d904370f5c698fbe7f1",
+    "data\\processed\\stage10_seed42\\manifest.json": "01df6e624ce887999bec89be5c45ca14be52250e05a4627cd9823face3e14605",
+    "data\\processed\\stage10_seed42\\normalization.json": "b07ae707cff15b3a6ef78dc2bfe1618ac831c160a685a6bfa01522cf30f05c2a",
+    "data\\processed\\stage10_seed42\\report.json": "20a563eb521a0901fd9e6f897a5c2b5a2d757134221dbe168dcf25e9d61259f5"
+  },
+  "protected_files_unchanged": true,
+  "achieved_noise_snr_db": 14.282256617481083,
+  "validation": {
+    "original": {
+      "samples": 32000,
+      "finite": true,
+      "historical_feature_cache_exact": true,
+      "peak": 0.999969482421875,
+      "min_db": -171.16266768567533,
+      "max_db": -4.857547632195623,
+      "fraction_below_display_floor": 0.19023559246568714,
+      "fraction_above_display_ceiling": 0.0,
+      "waveform_sha256": "29ebaa64046d2479791285a3726aa8da8c5f4a766d406ed34da672b6718a23b8",
+      "png_sha256": "f8261f641f1dfac1d20a545d0a940277b41696bffda0ef085a552e9f106f95b0"
+    },
+    "room": {
+      "samples": 32000,
+      "finite": true,
+      "historical_feature_cache_exact": true,
+      "peak": 0.8356549143791199,
+      "min_db": -197.91150982337166,
+      "max_db": -4.0717553917469465,
+      "fraction_below_display_floor": 0.11400197456298275,
+      "fraction_above_display_ceiling": 0.0,
+      "waveform_sha256": "e49b0e41094db5a1e155123e91d11cc8a1369e4606facd7f5b271058a9439629",
+      "png_sha256": "4810c9152271a960524ca4f0eda293a28faaa88d227d62f528e5ef68de855ae8"
+    },
+    "noise": {
+      "samples": 32000,
+      "finite": true,
+      "historical_feature_cache_exact": true,
+      "peak": 1.0867681503295898,
+      "min_db": -156.6573905856041,
+      "max_db": -4.914895053739862,
+      "fraction_below_display_floor": 0.0868614127804557,
+      "fraction_above_display_ceiling": 0.0,
+      "waveform_sha256": "03f772fdbaab607cd914ed972cf25e8481ed5af5d2c571f78c4264216e40b1e7",
+      "png_sha256": "8d808196cf42c7b41de54ed98a84836e7e9e276864ea75d2f6741072549f51be"
+    },
+    "device": {
+      "samples": 32000,
+      "finite": true,
+      "historical_feature_cache_exact": true,
+      "peak": 1.1958332061767578,
+      "min_db": -235.29121263071278,
+      "max_db": -4.557604761606263,
+      "fraction_below_display_floor": 0.21700834349652515,
+      "fraction_above_display_ceiling": 0.0,
+      "waveform_sha256": "490c5ac2d54f59c6ba5f6b3112297923451625d5580ff847b7db6639d0cd9ec0",
+      "png_sha256": "5708d070e6770ced322e28c3f9121bd6fc81248cfd43274f5e7ba9aa6ff5148a"
+    },
+    "codec": {
+      "samples": 32000,
+      "finite": true,
+      "historical_feature_cache_exact": true,
+      "peak": 1.0067975521087646,
+      "min_db": -163.59774507422944,
+      "max_db": -4.971153893181581,
+      "fraction_below_display_floor": 0.14855682676113596,
+      "fraction_above_display_ceiling": 0.0,
+      "waveform_sha256": "af26c8e4c68e6ef65c2f4922d3111d5b8b312c18d6ef975dbb29143f9ab4f0d6",
+      "png_sha256": "b0e13368b9c5a9ddb460c0e26dcfc61d44af400cc7e036c98105ceea5f35a10a"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+Condition,RMS change (dB),Peak
+
+Original,0.00000,0.69211
+
+Speaker only,-0.54174,0.69898
+
+Microphone only,-0.35487,0.64278
+
+Speaker + microphone,-0.80163,0.63197
+

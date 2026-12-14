@@ -1,0 +1,6 @@
+{
+  "current_run_inference_seconds": 0,
+  "inference_seconds": null,
+  "origin": "reused_saved_logits",
+  "smoke_validation_proxy": false
+}

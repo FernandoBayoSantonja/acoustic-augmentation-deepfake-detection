@@ -1,0 +1,16 @@
+{
+  "checkpoint_sha256": "ef4d0bb2c174c84f5952f05b8edceb89d1afaf8465885ae87e6378a52bd2fbfc",
+  "current_run_training_seconds": 0,
+  "matched_validation_inference_seconds": null,
+  "original_feature_preparation_seconds": null,
+  "original_inference_runtime": [
+    {
+      "condition": "devices",
+      "final_evaluation_seconds": "17.69378449999931",
+      "total_condition_seconds": "1204.4452587999986",
+      "training_and_validation_wall_seconds": "1186.7514742999992"
+    }
+  ],
+  "source": "results\\official_seed42\\devices",
+  "unavailable_timing_reason": "Original artifacts did not record these model/domain-specific timings."
+}

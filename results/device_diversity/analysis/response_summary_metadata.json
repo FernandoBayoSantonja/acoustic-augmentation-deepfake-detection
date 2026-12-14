@@ -1,0 +1,27 @@
+{
+  "axes": [
+    "k",
+    "role",
+    "quantile",
+    "frequency"
+  ],
+  "frequency_file": "../responses/frequency_hz.npy",
+  "k": [
+    1,
+    10,
+    100,
+    1000,
+    4000
+  ],
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "roles": [
+    "speaker",
+    "microphone",
+    "combined"
+  ],
+  "smoke_available_configurations": 4000
+}

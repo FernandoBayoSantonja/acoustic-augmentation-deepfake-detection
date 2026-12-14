@@ -1,0 +1,14 @@
+,Dataset,Split,Class,Files,sampling_rate,channels,format,subtype,Frames,Duration (s)
+
+0,FoR-2sec,training,real,6978,16000,1,WAV,PCM_16,32000–32000,2.000000–2.000000
+
+1,FoR-2sec,training,fake,6978,16000,1,WAV,PCM_16,32000–32000,2.000000–2.000000
+
+2,FoR-2sec,validation,real,1413,16000,1,WAV,PCM_16,32000–32000,2.000000–2.000000
+
+3,FoR-2sec,validation,fake,1413,16000,1,WAV,PCM_16,32000–32000,2.000000–2.000000
+
+4,FoR-rerec,testing,real,408,16000,1,WAVEX,PCM_32,26746–32208,1.671625–2.013000
+
+5,FoR-rerec,testing,fake,408,16000,1,WAVEX,PCM_32,26096–35561,1.631000–2.222562
+

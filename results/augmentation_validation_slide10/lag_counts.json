@@ -1,0 +1,9 @@
+{
+  "cases": 4000,
+  "zero_lag": 2565,
+  "absolute_lag_at_most_one": 3765,
+  "absolute_lag_over_one": 235,
+  "negative_lag": 1233,
+  "positive_lag": 202,
+  "maximum_absolute_lag_ms": 98.9375
+}

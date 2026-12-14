@@ -1,0 +1,13 @@
+{
+  "audio_loading": false,
+  "executed_cells": 11,
+  "inference": false,
+  "notebook_sha256": "9ab8cbbae94e25c96b60174383dde344f6040fe212b4fe7d33418abb32b232e7",
+  "original_notebook_sha256": "c4d2ae7a2a45407ba2b43b0071578c8286aac37b909f3a2088d012d7ff587c44",
+  "protected_existing_files_unchanged": 288,
+  "provenance_note": "Original analysis/complete.json remains unchanged and references the archived pre-extension notebook hash. The extended notebook is authenticated here; the old marker no longer authenticates its current contents.",
+  "script_sha256": "4dd9758f31e139545b41a34a5361302c2482033a852b464ef19f3a6274ece74e",
+  "seconds": 99.2338723000139,
+  "status": "passed",
+  "training": false
+}

@@ -1,0 +1,5 @@
+{
+  "feature_preparation_seconds": 22.391874300214113,
+  "sample_policy": "native duration, no cropping or padding",
+  "smoke_validation_proxy": false
+}

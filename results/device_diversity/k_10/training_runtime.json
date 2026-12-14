@@ -1,0 +1,7 @@
+{
+  "origin": "measured",
+  "timing": "Sum of completed active epoch wall times; excludes checkpoint serialization, restart downtime and initial setup.",
+  "training_and_validation_wall_seconds": 1202.6979021999869,
+  "training_seconds": 1081.4668020999525,
+  "validation_seconds": 121.23070689997985
+}

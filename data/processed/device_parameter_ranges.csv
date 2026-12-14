@@ -1,0 +1,11 @@
+role,parameter,low,high,unit,sampling
+speaker,highpass_hz,80.0,300,Hz,"independent continuous NumPy uniform(low, high)"
+speaker,lowpass_hz,4000.0,7500,Hz,"independent continuous NumPy uniform(low, high)"
+speaker,peak_hz,300.0,3000,Hz,"independent continuous NumPy uniform(low, high)"
+speaker,peak_gain_db,-6.0,6,dB,"independent continuous NumPy uniform(low, high)"
+speaker,q,0.5,2,dimensionless,"independent continuous NumPy uniform(low, high)"
+microphone,highpass_hz,30.0,150,Hz,"independent continuous NumPy uniform(low, high)"
+microphone,lowpass_hz,5000.0,7500,Hz,"independent continuous NumPy uniform(low, high)"
+microphone,peak_hz,500.0,4000,Hz,"independent continuous NumPy uniform(low, high)"
+microphone,peak_gain_db,-4.0,4,dB,"independent continuous NumPy uniform(low, high)"
+microphone,q,0.5,2,dimensionless,"independent continuous NumPy uniform(low, high)"

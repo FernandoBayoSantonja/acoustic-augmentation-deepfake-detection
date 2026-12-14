@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "augmentation_parameters.json": "6dcbc3cae302c3921868da0e0f14a9f1d44f8c55b0744a5547e450bd3bdfcb51",
+    "comparison.csv": "b0e04dc209f7744ed822ac3e83eb46692ede5b6b336a5796ad24e67076695b24",
+    "confusion_matrices.json": "ab8e7bdb532d5a1f419ace270a2df3734c3c2c686693f5f03c939663a8f7cc43",
+    "devices.npy": "1be13ae0afd80cb3e65f7a0e310d8676eb229987dd3f4ebc6af301eed30ed590",
+    "full_chain.npy": "aa30733f423e66155d2033210507c611db0d456c82bba5fafca25b0f3914b761",
+    "manifest.json": "85100fa11e3b4b888d2b9e0c9ea23c5d24a6488f59d0d76b0a8b30960d7efe19",
+    "metrics.csv": "1bd3d49866a44b9fe5d8ee9f3dc86f28b8fa29eaa91cfd6f5e8c1c84020112d8",
+    "noise.npy": "0834913af680a9fab52e76a6a9b4081b00c95ffd22f1df6b75353ae8b3a5626f",
+    "opus.npy": "bd2d236d18fe5949e3624e37574e77fadc7a9d3118e9f802163c9ac754419362",
+    "predictions.csv": "779d89f125f99b5fa976f75627f3dce5f2a616d5e267dee5a31f0029cd00135d",
+    "report.json": "0dca9cd608b07c1dfc7985655e2989abf839545153d2c879a12e8202f01c4f71",
+    "room.npy": "0635fe21b33adca743e2c2423d04837d5c15c812085d64e8e6af722ba4e7861a"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "attenuation": "Negative saved band-mean gain in dB; negative attenuation denotes boost.",
+  "band_hz": [
+    100,
+    7500
+  ],
+  "effective_bandwidth": "Equivalent rectangular bandwidth: integral of linear power response divided by maximum in-band power, over 100\u20137500 Hz.",
+  "group_delay": "-1000/(2*pi) d(unwrapped phase)/df; NumPy gradient with actual nonuniform saved frequency grid and second-order boundary differences; milliseconds.",
+  "minus3db_width": "Grid-based occupied width: trapezoidal integral of indicator(gain >= in-band maximum minus 3 dB). May include disjoint intervals; not a fitted cutoff pair.",
+  "phase": "Saved unwrapped phase convention; absolute offset is conventional. Phase slope/group delay is the interpretable timing descriptor, not codec or acoustic latency.",
+  "uncertainty": "Finite-grid derived descriptors, not independent physical measurements. No resynthesis, new filter response evaluation, or tuning."
+}

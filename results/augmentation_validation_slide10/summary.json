@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "metrics": [
+    {
+      "metric": "maximum_absolute_snr_error_db",
+      "value": 5.265308473667574e-07,
+      "cases": 4000,
+      "origin": "retrieved",
+      "source": "noise.csv"
+    },
+    {
+      "metric": "invalid_full_chain_outputs",
+      "value": 0,
+      "cases": 4000,
+      "origin": "retrieved_from_exhaustive_report",
+      "source": "full_chain.csv"
+    },
+    {
+      "metric": "maximum_absolute_convolution_error",
+      "value": 8.960610862196461e-07,
+      "cases": 100,
+      "origin": "newly_computed",
+      "source": "room.csv"
+    },
+    {
+      "metric": "maximum_absolute_device_frequency_response_error_db",
+      "value": 0.6438325601464925,
+      "cases": 4000,
+      "origin": "newly_computed",
+      "source": "devices.csv"
+    },
+    {
+      "metric": "maximum_absolute_codec_sample_count_difference",
+      "value": 0,
+      "cases": 4000,
+      "origin": "newly_computed",
+      "source": "codecs.csv"
+    },
+    {
+      "metric": "maximum_absolute_codec_residual_delay_samples",
+      "value": 1583,
+      "cases": 4000,
+      "origin": "newly_computed",
+      "source": "codecs.csv"
+    }
+  ],
+  "validation_failures": [],
+  "total_execution_seconds": 1642.2537239999947,
+  "timings_seconds": {
+    "retrieval": 0.060745199996745214,
+    "room": 169.826387299996,
+    "devices": 375.21880099999544,
+    "codecs": 1083.1145172999968
+  },
+  "protected_artifacts_unchanged": 109,
+  "codec_feature_replay_exact_cases": 4000,
+  "limitations": [
+    "Room results cover 100 deterministic class-balanced examples, not all training recordings.",
+    "Device metric is a finite-grid, -120 dB-floor, finite-unit-impulse measurement including float32 rounding; not an unfloored continuous-frequency bound.",
+    "Correlation lag is content-dependent and is not total codec latency or guaranteed uniform temporal displacement.",
+    "Full-chain per-recording pass indicators are retrieved from prior exhaustive all-pass evidence; no new full-chain waveforms were generated."
+  ]
+}

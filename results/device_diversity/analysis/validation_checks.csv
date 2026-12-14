@@ -1,0 +1,16 @@
+k,domain,count,real,fake,status
+1,clean_validation,1000,500,500,passed
+1,matched_device_validation,1000,500,500,passed
+1,rerecorded_test,816,408,408,passed
+10,clean_validation,1000,500,500,passed
+10,matched_device_validation,1000,500,500,passed
+10,rerecorded_test,816,408,408,passed
+100,clean_validation,1000,500,500,passed
+100,matched_device_validation,1000,500,500,passed
+100,rerecorded_test,816,408,408,passed
+1000,clean_validation,1000,500,500,passed
+1000,matched_device_validation,1000,500,500,passed
+1000,rerecorded_test,816,408,408,passed
+4000,clean_validation,1000,500,500,passed
+4000,matched_device_validation,1000,500,500,passed
+4000,rerecorded_test,816,408,408,passed

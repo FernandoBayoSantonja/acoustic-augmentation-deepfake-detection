@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "frequency_hz.npy": "8d3dd80dfc1282934b5010be9504d754886b4b76439f0f84fd2e3fb158061601",
+    "magnitude_db.npy": "6e1ad567bd22a69d7e728f801590c017c5c430b03a12eb24f2d2e2119df88372",
+    "metadata.json": "ea722848b3c33216592517e1d1e509a5463e2b673b45627987f293b2105f6d47",
+    "phase_radians.npy": "585fb6dfbec438c8cf55545c1676a0963006e79aa7740822e3e52efabea8298a",
+    "progress.json": "ef7211ee5b34b3c5c9f87e282fdddc877e93a4e4fa3dc51cffcb404cb49945b9",
+    "severity.csv": "ca3c929d4878d9c9c804e2b102d039c83c97498716897ab3ec0249bcfa21b313"
+  }
+}

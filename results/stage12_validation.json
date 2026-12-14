@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "metric_reference_cases": 104,
+  "repeated_six_condition_smoke": "bit-identical checkpoints, predictions and metrics",
+  "resume": "completed conditions skipped; completed training checkpoint reused for evaluation; corrupted completion rejected",
+  "identical_initialization_and_order": true,
+  "partial_batch": "66 synthetic examples, batch 64, exactly two Adam updates",
+  "native_inference_shapes": [
+    [
+      1,
+      1,
+      64,
+      101
+    ],
+    [
+      1,
+      1,
+      64,
+      301
+    ]
+  ],
+  "verified_official_cache_counts": {
+    "training": 4000,
+    "validation": 1000
+  },
+  "official_cache_files_hashed": 11,
+  "test_data_access": false,
+  "official_experiments_started": false
+}

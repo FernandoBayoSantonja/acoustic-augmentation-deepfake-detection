@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.916,
+  "balanced_accuracy": 0.9159999999999999,
+  "condition": "k_1",
+  "domain": "clean_validation",
+  "eer": 0.02400000000000002,
+  "f1": 0.9225092250922509,
+  "fn": 0,
+  "fp": 84,
+  "log_loss": 0.22545329531809988,
+  "n": 1000,
+  "precision": 0.8561643835616438,
+  "recall": 1.0,
+  "roc_auc": 0.996788,
+  "specificity": 0.832,
+  "tn": 416,
+  "tp": 500
+}

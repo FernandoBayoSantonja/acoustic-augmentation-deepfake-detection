@@ -1,0 +1,8 @@
+Category,Source (relative to MUSAN),Start sample,Start (s),Segment length
+
+noise,noise/free-sound/noise-free-sound-0710.wav,458100,28.631250,32000
+
+speech,speech/us-gov/speech-us-gov-0011.wav,8214796,513.424750,32000
+
+music,music/jamendo/music-jamendo-0206.wav,1676739,104.796188,32000
+

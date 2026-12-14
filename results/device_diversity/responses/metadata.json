@@ -1,0 +1,16 @@
+{
+  "computation_seconds": 13.72501739920699,
+  "configurations": 4000,
+  "grid_points": 4099,
+  "magnitude": "20 log10(abs(H)), numerical floor 1e-12 (-240 dB)",
+  "phase": "unwrapped radians; NaN where magnitude below 1e-12; undefined response phase is not imputed",
+  "rank_mapping": "inventory.json; nested inventories are prefixes",
+  "roles": [
+    "speaker",
+    "microphone",
+    "combined"
+  ],
+  "severity": "Frequency-weighted trapezoidal RMS of gain_dB relative to 0 dB over 100-7500 Hz; mean gain_dB over 100-300 and 4000-7500 Hz, all band endpoints included.",
+  "smoke": false,
+  "transfer_function": "implemented float64 SOS coefficient responses; speaker x microphone product; excludes float32 waveform rounding"
+}

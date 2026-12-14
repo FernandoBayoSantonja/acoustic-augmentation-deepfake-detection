@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "final.pt": "ef4d0bb2c174c84f5952f05b8edceb89d1afaf8465885ae87e6378a52bd2fbfc",
+    "reuse.json": "e7fee08dc89ce1245a284713e48b470023404dadc16542ee5507ee54d7d5a0f1",
+    "training_history.csv": "c8438dee867cf3a82d62808c20cba950155c11302d3ded96c606fea7c1329d2f",
+    "training_runtime.json": "2c380d0394454744af45d57d8dc1ca5c0c27e21f8786f482207dd4bba8ac7d61"
+  }
+}

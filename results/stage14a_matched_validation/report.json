@@ -1,0 +1,14 @@
+{
+  "augmented_predictions": 5000,
+  "deterministic_replay_checked": false,
+  "generation_seconds": 740.7308470999997,
+  "inference_and_export_seconds": 62.79081239999505,
+  "official_artifacts_unchanged": true,
+  "post_hoc_diagnostic": true,
+  "retraining": false,
+  "smoke": false,
+  "status": "passed",
+  "test_audio_access": false,
+  "total_seconds": 857.1207630999997,
+  "validation_recordings": 1000
+}
